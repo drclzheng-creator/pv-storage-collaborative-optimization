@@ -1,0 +1,2 @@
+﻿scenario,service_date,status,objective_yuan,total_load_kwh,total_pv_kwh,total_grid_import_kwh,total_grid_charge_kwh,total_charge_kwh,total_discharge_kwh,total_pv_curtail_kwh,max_supply_balance_error_kw,max_pv_balance_error_kw,max_grid_import_balance_error_kw,final_soc_kwh,message
+overcast,2026-05-13,OPTIMAL,229538.3681,408052.8,1892.45,406666.42,1200.0,2663.5,2157.43,0.0,0.0,0.0,0.0,8000.0,
