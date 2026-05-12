@@ -1,2 +1,4 @@
 ortools>=9.10
 matplotlib>=3.8
+fastapi>=0.111
+uvicorn>=0.30

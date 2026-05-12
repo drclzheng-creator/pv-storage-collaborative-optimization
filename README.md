@@ -51,6 +51,17 @@ python run_pipeline_test.py --scenario sunny --request-json inputs/request_sunny
 PYTHONPYCACHEPREFIX=/private/tmp/yueda_pycache python3 -m unittest discover -s . -p 'test_*.py'
 ```
 
+启动 FastAPI 服务：
+
+```bash
+uvicorn service.fastapi_app:app --host 0.0.0.0 --port 8000
+```
+
+接口：
+
+- `GET /health`：健康检查。
+- `POST /optimize`：接收 request JSON，返回 response JSON，不读写本地文件。
+
 ## Request JSON
 
 `request.json` 用于承载单个场景的日前优化输入数据。设备参数仍从 `config/plant_config.py` 读取，request 主要包含业务日期、场景、预测粒度、场景元信息和逐时段预测数据。
